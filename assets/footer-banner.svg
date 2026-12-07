@@ -1,0 +1,24 @@
+<svg width="100%" viewBox="0 0 1200 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footBg" x1="0" y1="0" x2="1200" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060608"/>
+      <stop offset="50%" stop-color="#0d0d12"/>
+      <stop offset="100%" stop-color="#060608"/>
+    </linearGradient>
+    <linearGradient id="footNeon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d8ff2e" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#d8ff2e"/>
+      <stop offset="50%" stop-color="#ff4d2d"/>
+      <stop offset="75%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="108" rx="14" fill="url(#footBg)" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="0" y="0" width="1200" height="3" fill="url(#footNeon)"/>
+  <text x="600" y="48" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-weight="800" font-size="18" letter-spacing="0.2em" fill="#f5f4f0">
+    FRSE<tspan fill="#d8ff2e">XITE</tspan><tspan fill="#ff4d2d">®</tspan> // NAKUMA DIGITAL STUDIO
+  </text>
+  <text x="600" y="76" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="0.16em" fill="#92919c">
+    CRAFTING INTERACTIVE WEB • VISUALS • MOTION • KUDUS, INDONESIA
+  </text>
+</svg>
