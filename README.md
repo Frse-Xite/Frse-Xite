@@ -218,10 +218,9 @@
 
 <div align="center">
 
-<!-- STATS & TOP LANGUAGES -->
+<!-- AUTO-GENERATED PROFILE DETAILS & CONTRIBUTION GRAPH -->
 <p>
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Frse-Xite&show_icons=true&hide_border=false&bg_color=060608&title_color=d8ff2e&icon_color=ff4d2d&text_color=f5f4f0&border_color=d8ff2e&ring_color=d8ff2e&include_all_commits=true&count_private=true" alt="Frse-Xite GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Frse-Xite&layout=compact&hide_border=false&bg_color=060608&title_color=d8ff2e&text_color=f5f4f0&border_color=ff4d2d&langs_count=8" alt="Frse-Xite Top Languages" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Frse-Xite Profile Details & Contribution Graph" />
 </p>
 
 <!-- STREAK STATS -->
@@ -229,30 +228,20 @@
   <img src="https://streak-stats.demolab.com?user=Frse-Xite&theme=dark&background=060608&border=38BDF8&ring=d8ff2e&fire=ff4d2d&currStreakLabel=d8ff2e&currStreakNum=f5f4f0&sideNums=f5f4f0&sideLabels=92919c&dates=92919c&stroke=14141c" alt="GitHub Streak Stats" />
 </p>
 
-<!-- ACTIVITY GRAPH -->
+<!-- AUTO-GENERATED STATS & LANGUAGE BREAKDOWN -->
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Frse-Xite&bg_color=060608&color=d8ff2e&line=ff4d2d&point=38BDF8&area=true&area_color=d8ff2e&hide_border=false&custom_title=FRSEXITE%20%2F%2F%20CONTRIBUTION%20TELEMETRY" width="100%" alt="Contribution Activity Graph" />
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="Frse-Xite GitHub Stats" />
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" width="49%" alt="Frse-Xite Productive Time" />
 </p>
 
-<!-- COLLAPSIBLE TROPHIES & AUTO-GENERATED SUMMARY CARDS -->
+<!-- COLLAPSIBLE LANGUAGE TELEMETRY -->
 <details>
-<summary><img src="./assets/icons/award.svg" width="16" height="16" align="absmiddle" alt="Award" /> <b>Klik untuk melihat GitHub Trophies & Detailed Profile Summary</b></summary>
+<summary><img src="./assets/icons/award.svg" width="16" height="16" align="absmiddle" alt="Award" /> <b>Klik untuk melihat Detailed Language Breakdown</b></summary>
 <br/>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Frse-Xite&theme=matrix&no-frame=false&no-bg=false&margin-w=6&margin-h=6&column=7" alt="GitHub Trophies" />
-</p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details Card" />
-</p>
-<p align="center">
-  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per Language" />
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Language" />
-</p>
-<p align="center">
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Stats Summary" />
-  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" />
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" alt="Repos per Language" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Most Commit Language" />
 </p>
 
 </details>
