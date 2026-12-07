@@ -52,7 +52,7 @@
   "engineer": "Nakubima Arbiansyah",
   "location": "Kudus, Indonesia (WIB / UTC+7)",
   "status": "[ONLINE] AVAILABLE FOR FREELANCE & COLLABORATION",
-  "languages": ["HTML", "CSS", "JavaScript", "TypeScript"],
+  "languages": ["HTML", "CSS", "JavaScript", "TypeScript", "Kotlin", "PHP", "Python"],
   "disciplines": [
     "Interactive Frontend & Full-Stack Web Engineering",
     "Fashion Graphic Design & Visual Art Direction",
@@ -171,7 +171,7 @@
 
 <!-- EXACT LANGUAGES CODED ON GITHUB -->
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,git,github,githubactions&theme=dark&perline=7" alt="GitHub Coded Languages and Tools" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,kotlin,php,py,git,github,githubactions&theme=dark&perline=10" alt="GitHub Coded Languages and Tools" />
 </a>
 
 <br/><br/>
@@ -181,6 +181,9 @@
   <img src="https://img.shields.io/badge/CSS3-060608?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-060608?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-060608?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Kotlin-060608?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/PHP-060608?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
+  <img src="https://img.shields.io/badge/Python-060608?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
 </p>
 
 <p>
