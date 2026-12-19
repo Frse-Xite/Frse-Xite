@@ -59,7 +59,7 @@
     "Editorial Photography & Commercial Videography",
     "Rhythmic Video Editing & Motion Post-Production"
   ],
-  "ecosystem": ["FrseXite", "Nakuma Digital Studio", "XiteHUB Dev", "XiteLabs", "Luminous Foto", "Lumiganizer", "SaSave"],
+  "ecosystem": ["FrseXite", "Nakuma Digital Studio", "XiteHUB Dev", "XiteLabs", "Luminous Foto", "Lumiganizer", "SaSave", "XiteFit"],
   "motto": "90% scroll Fesnuk, 100% ship bold digital products"
 }
 ```
@@ -78,7 +78,7 @@
 
 - **Focus:** Interactive Frontend, Full-Stack Web Applications, UI/UX Systems, Mobile App Development, IT Architecture & Hardware/Network Engineering.
 - **Signature Style:** Kinetic preloaders, HTML5 `<canvas>` particle physics & generative visuals, Web Audio procedural micro-SFX, smooth micro-interactions, and high-performance zero-bloat web apps.
-- **Flagship Platforms:** [`frsexite.web.id`](https://frsexite.web.id) • [`xitelabs.web.id`](https://xitelabs.web.id) • [`SaSave`](https://github.com/Frse-Xite/sasave-releases)
+- **Flagship Platforms:** [`frsexite.web.id`](https://frsexite.web.id) • [`xitelabs.web.id`](https://xitelabs.web.id) • [`SaSave`](https://github.com/Frse-Xite/sasave-releases) • [`XiteFit`](https://github.com/Frse-Xite/xitefit)
 
 </details>
 
@@ -159,6 +159,30 @@
       <a href="https://github.com/Frse-Xite/sasave-releases" target="_blank"><b>Download Releases & Checksums</b></a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <table width="100%">
+        <tr>
+          <td width="160" align="center" valign="middle">
+            <a href="https://github.com/Frse-Xite/xitefit" target="_blank">
+              <img src="./assets/xitefit-preview.png" alt="XiteFit App Preview" width="140" />
+            </a>
+          </td>
+          <td valign="top">
+            <h3><img src="./assets/icons/smartphone.svg" width="18" height="18" align="absmiddle" alt="Health App" /> <a href="https://github.com/Frse-Xite/xitefit" target="_blank">XiteFit — Open Source Glassmorphism Health &amp; Fitness</a></h3>
+            <p>Aplikasi kesehatan &amp; kebugaran <b>Open Source (MIT)</b> besutan <b>XiteHub Developer</b> dengan tema Dark Cosmic Glassmorphism — mencakup pelacak langkah, kalori, jarak, <b>Heart Pts berbasis wearable BLE</b>, <b>Jurnal Aktivitas otomatis</b>, tidur, hidrasi, nutrisi, pelacak siklus lengkap, <b>Mode Berkendara deteksi otomatis</b>, kalkulator BMI/BMR/TDEE, serta login Google.</p>
+            <p>
+              <img src="https://img.shields.io/badge/Open_Source-MIT-060608?style=flat-square&logo=opensourceinitiative&logoColor=38BDF8" alt="Open Source MIT" />
+              <img src="https://img.shields.io/badge/React_%2B_TypeScript-060608?style=flat-square&logo=react&logoColor=61DAFB" alt="React TypeScript" />
+              <img src="https://img.shields.io/badge/Android_APK-060608?style=flat-square&logo=android&logoColor=3DDC84" alt="Android APK" />
+              <img src="https://img.shields.io/github/downloads/Frse-Xite/xitefit/total?label=Downloads&style=flat-square&color=38BDF8&labelColor=060608" alt="XiteFit Downloads" />
+            </p>
+            <a href="https://github.com/Frse-Xite/xitefit" target="_blank"><b>Source Repo</b></a> • <a href="https://github.com/Frse-Xite/xitefit/releases" target="_blank"><b>Download APK Releases</b></a>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
 </table>
 
 <div align="center">
@@ -209,7 +233,7 @@
 | <img src="./assets/icons/cloud.svg" width="14" height="14" align="absmiddle" alt="SaaS" /> [xitelabs.web.id](https://xitelabs.web.id) *(SaaS Gallery)* | <img src="https://cdn.simpleicons.org/instagram/ff4d2d" width="14" height="14" align="absmiddle" alt="IG" /> [@nakuma.digital.studio](https://instagram.com/nakuma.digital.studio) | <img src="https://cdn.simpleicons.org/tiktok/38BDF8" width="14" height="14" align="absmiddle" alt="TikTok" /> [@official.luminousfoto](https://tiktok.com/@official.luminousfoto) |
 | <img src="./assets/icons/camera.svg" width="14" height="14" align="absmiddle" alt="Studio" /> [luminousfoto.web.id](https://luminousfoto.web.id) *(Studio)* | <img src="https://cdn.simpleicons.org/instagram/38BDF8" width="14" height="14" align="absmiddle" alt="IG" /> [@xitehub.dev](https://instagram.com/xitehub.dev) | <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="14" height="14" align="absmiddle" alt="WhatsApp" /> [WhatsApp Direct Brief](https://wa.me/6287868968088) |
 | <img src="./assets/icons/smartphone.svg" width="14" height="14" align="absmiddle" alt="App" /> [SaSave Releases](https://github.com/Frse-Xite/sasave-releases) *(Android)* | <img src="https://cdn.simpleicons.org/instagram/a855f7" width="14" height="14" align="absmiddle" alt="IG" /> [@luminous.foto](https://instagram.com/luminous.foto) | <img src="./assets/icons/mail.svg" width="14" height="14" align="absmiddle" alt="Email" /> [nasikhulumam71@gmail.com](mailto:nasikhulumam71@gmail.com) |
-| | <img src="https://cdn.simpleicons.org/instagram/d8ff2e" width="14" height="14" align="absmiddle" alt="IG" /> [@luminous.organizer](https://instagram.com/luminous.organizer) | |
+| <img src="./assets/icons/smartphone.svg" width="14" height="14" align="absmiddle" alt="Health" /> [XiteFit Open Source](https://github.com/Frse-Xite/xitefit) *(Health App)* | <img src="https://cdn.simpleicons.org/instagram/d8ff2e" width="14" height="14" align="absmiddle" alt="IG" /> [@luminous.organizer](https://instagram.com/luminous.organizer) | |
 
 </div>
 
