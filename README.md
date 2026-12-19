@@ -161,26 +161,15 @@
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <table width="100%">
-        <tr>
-          <td width="160" align="center" valign="middle">
-            <a href="https://github.com/Frse-Xite/xitefit" target="_blank">
-              <img src="./assets/xitefit-preview.png" alt="XiteFit App Preview" width="140" />
-            </a>
-          </td>
-          <td valign="top">
-            <h3><img src="./assets/icons/smartphone.svg" width="18" height="18" align="absmiddle" alt="Health App" /> <a href="https://github.com/Frse-Xite/xitefit" target="_blank">XiteFit — Open Source Glassmorphism Health &amp; Fitness</a></h3>
-            <p>Aplikasi kesehatan &amp; kebugaran <b>Open Source (MIT)</b> besutan <b>XiteHub Developer</b> dengan tema Dark Cosmic Glassmorphism — mencakup pelacak langkah, kalori, jarak, <b>Heart Pts berbasis wearable BLE</b>, <b>Jurnal Aktivitas otomatis</b>, tidur, hidrasi, nutrisi, pelacak siklus lengkap, <b>Mode Berkendara deteksi otomatis</b>, kalkulator BMI/BMR/TDEE, serta login Google.</p>
-            <p>
-              <img src="https://img.shields.io/badge/Open_Source-MIT-060608?style=flat-square&logo=opensourceinitiative&logoColor=38BDF8" alt="Open Source MIT" />
-              <img src="https://img.shields.io/badge/React_%2B_TypeScript-060608?style=flat-square&logo=react&logoColor=61DAFB" alt="React TypeScript" />
-              <img src="https://img.shields.io/badge/Android_APK-060608?style=flat-square&logo=android&logoColor=3DDC84" alt="Android APK" />
-              <img src="https://img.shields.io/github/downloads/Frse-Xite/xitefit/total?label=Downloads&style=flat-square&color=38BDF8&labelColor=060608" alt="XiteFit Downloads" />
-            </p>
-            <a href="https://github.com/Frse-Xite/xitefit" target="_blank"><b>Source Repo</b></a> • <a href="https://github.com/Frse-Xite/xitefit/releases" target="_blank"><b>Download APK Releases</b></a>
-          </td>
-        </tr>
-      </table>
+      <h3><img src="./assets/icons/smartphone.svg" width="18" height="18" align="absmiddle" alt="Health App" /> <a href="https://github.com/Frse-Xite/xitefit" target="_blank">XiteFit — Open Source Glassmorphism Health &amp; Fitness</a></h3>
+      <p>Aplikasi kesehatan &amp; kebugaran <b>Open Source (MIT)</b> besutan <b>XiteHub Developer</b> yang berjalan 100% lokal tanpa login — dilengkapi sensor langkah otomatis, <b>Heart Pts berbasis wearable BLE</b>, <b>Jurnal Aktivitas otomatis</b>, pelacak tidur, hidrasi, nutrisi, siklus lengkap, <b>Mode Berkendara deteksi otomatis</b>, serta rilis APK otomatis via GitHub Releases.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Open_Source-MIT-060608?style=flat-square&logo=opensourceinitiative&logoColor=38BDF8" alt="Open Source MIT" />
+        <img src="https://img.shields.io/badge/React_%2B_TypeScript-060608?style=flat-square&logo=react&logoColor=61DAFB" alt="React TypeScript" />
+        <img src="https://img.shields.io/badge/Android_APK-060608?style=flat-square&logo=android&logoColor=3DDC84" alt="Android APK" />
+        <img src="https://img.shields.io/github/downloads/Frse-Xite/xitefit/total?label=Downloads&style=flat-square&color=38BDF8&labelColor=060608" alt="XiteFit Downloads" />
+      </p>
+      <a href="https://github.com/Frse-Xite/xitefit" target="_blank"><b>Source Repo</b></a> • <a href="https://github.com/Frse-Xite/xitefit/releases" target="_blank"><b>Download APK Releases</b></a>
     </td>
   </tr>
 </table>
