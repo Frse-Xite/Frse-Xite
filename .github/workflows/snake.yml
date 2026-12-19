@@ -1,4 +1,4 @@
-name: Generate Dark Neon Contribution Snake
+name: Generate Dark Neon RGB Contribution Snake
 
 on:
   schedule:
@@ -18,17 +18,44 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Generate Frse-Xite Neon Snake SVGs
+      - name: Generate Frse-Xite Contribution Snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=d8ff2e&color_dots=#14141c,#3a4a0c,#6e8c14,#a3cc1f,#d8ff2e
+            dist/github-contribution-grid-snake.svg?color_snake=#ff0055
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ff0055&color_dots=#14141c,#1f3a52,#2563eb,#7c3aed,#d8ff2e
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Push Snake SVGs to output branch
+      - name: Inject Flowing RGB Animation into Snake SVGs
+        run: |
+          node -e '
+            const fs = require("fs");
+            const files = [
+              "dist/github-contribution-grid-snake.svg",
+              "dist/github-contribution-grid-snake-dark.svg"
+            ];
+            const rgbKeyframes = "@keyframes rgbFlow{0%{fill:#ff0055}16%{fill:#ff7700}33%{fill:#d8ff2e}50%{fill:#00ff88}66%{fill:#00e5ff}83%{fill:#a855f7}100%{fill:#ff0055}}";
+            for (const file of files) {
+              let svg = fs.readFileSync(file, "utf8");
+              // Ensure valid hex fallback on --cs
+              svg = svg.replace(/--cs:([0-9a-fA-F]{6})/g, "--cs:#$1");
+              // Extract dynamic snake path duration (e.g. 11700ms)
+              const durMatch = svg.match(/\.s\{[^}]*animation:none linear (\d+ms) infinite/);
+              const dur = durMatch ? durMatch[1] : "12000ms";
+              // Inject rgbFlow keyframes and combine path + RGB animations per segment with staggered wave delay
+              svg = svg.replace(/\.s\.s(\d+)\{([^}]*?)animation-name:s(\d+)\}/g, (_, idx, body, animIdx) => {
+                const delay = (-0.35 * Number(idx)).toFixed(2);
+                return `.s.s${idx}{${body}animation:s${animIdx} ${dur} linear infinite,rgbFlow 2.4s linear infinite ${delay}s}`;
+              });
+              svg = svg.replace("</style>", rgbKeyframes + "</style>");
+              fs.writeFileSync(file, svg, "utf8");
+              console.log("Injected RGB animation into", file, "with path duration", dur);
+            }
+          '
+
+      - name: Push RGB Snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
