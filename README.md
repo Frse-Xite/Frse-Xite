@@ -254,9 +254,9 @@
 <!-- ANIMATED NEON CONTRIBUTION SNAKE (AUTO-GENERATED VIA GITHUB ACTIONS) -->
 <h3><img src="./assets/icons/git-branch.svg" width="18" height="18" align="absmiddle" alt="Contribution Graph" /> Neon Contribution Snake</h3>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Frse-Xite/Frse-Xite/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Frse-Xite/Frse-Xite/output/github-contribution-grid-snake.svg" />
-  <img alt="Frse-Xite Contribution Snake" src="https://raw.githubusercontent.com/Frse-Xite/Frse-Xite/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Frse-Xite/Frse-Xite/output/github-contribution-grid-snake-dark.svg?v=rgb2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Frse-Xite/Frse-Xite/output/github-contribution-grid-snake.svg?v=rgb2" />
+  <img alt="Frse-Xite Contribution Snake" src="https://raw.githubusercontent.com/Frse-Xite/Frse-Xite/output/github-contribution-grid-snake-dark.svg?v=rgb2" width="100%" />
 </picture>
 
 <img src="./assets/divider-neon.svg" width="100%" alt="Neon Divider" />
